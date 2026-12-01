@@ -17,7 +17,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=github-releases depName=timescale/timescaledb
-  default = "2.32.1"
+  default = "2.32.2"
 }
 
 variable "OLD_VERSION" {
