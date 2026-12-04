@@ -50,6 +50,7 @@ RUN CODENAME="$(. /etc/os-release && echo "${VERSION_CODENAME}")" \
     ca-certificates \
     clang \
     curl \
+    libicu-dev \
     libssl-dev \
     pkg-config \
     "postgresql-server-dev-${PG_MAJOR}=${PG_PKG_VERSION}" \
